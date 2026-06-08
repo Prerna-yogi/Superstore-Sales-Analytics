@@ -1,5 +1,6 @@
- 📊 Superstore Sales Analytics Dashboard
-
+ ##📊 Dashboard Preview
+ ![Dashboard Screenshot](dashboard-screenshot.png)
+ 
 ## 📌 Project Overview
 Built an end-to-end Power BI dashboard analyzing Superstore sales data to identify key revenue drivers, profit margins, and loss-making regions across the United States.
 
